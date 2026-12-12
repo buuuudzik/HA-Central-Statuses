@@ -69,7 +69,6 @@ const labels={
   coreReady:['Core returned card status.','Core zwrócił stan karty.','Core hat Kartenstatus geliefert.','Core devolvió el estado.','Core a renvoyé l’état.','Core ha restituito lo stato.','O Core devolveu o estado.'],
   current:['Current','Aktualne','Aktuell','Actualizado','À jour','Aggiornato','Atualizado'],
   outdated:['Install or update','Zainstaluj lub zaktualizuj','Installieren oder aktualisieren','Instalar o actualizar','Installer ou mettre à jour','Installa o aggiorna','Instalar ou atualizar'],
-  installHa:['Install in Home Assistant','Zainstaluj w Home Assistancie','In Home Assistant installieren','Instalar en Home Assistant','Installer dans Home Assistant','Installa in Home Assistant','Instalar no Home Assistant'],
 }
 export const resolveLanguage=value=>keys.includes(value?.toLowerCase().split('-')[0])?value.toLowerCase().split('-')[0]:'en'
 export const t=(language,key)=>labels[key]?.[keys.indexOf(resolveLanguage(language))] ?? key

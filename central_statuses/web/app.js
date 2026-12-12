@@ -118,12 +118,12 @@ function settings() {
     <pre>type: custom:central-statuses</pre>
     ${zones.length?`<label class="field">${label('zone')}<select id="card-zone">${zones.map(item=>`<option ${item===zone?'selected':''}>${escape(item)}</option>`).join('')}</select></label>`:''}
     <pre>type: custom:central-statuses-zone
-zone: ${escape(JSON.stringify(zone))}</pre><div class="grid spaced"><central-statuses id="demo"></central-statuses><central-statuses-zone id="demo-zone"></central-statuses-zone></div>`)
+zone: ${escape(JSON.stringify(zone))}</pre><div class="grid spaced"><central-statuses id="demo"></central-statuses><central-statuses-zone id="demo-zone"></central-statuses-zone></div>`) +
+    `<footer class="support-links"><a class="coffee" href="https://buymeacoffee.com/buuuudzik" target="_blank" rel="noopener noreferrer">Buy me a coffee</a></footer>`
 }
 function toolbar() {for (const save of view.querySelectorAll('[data-action="save"]')) save.disabled=busy||!changed}
 function render() {
   document.documentElement.lang=language()
-  $('#install-ha').textContent=t(language(),'installHa')
   $('#tabs').innerHTML=['overview','edit','settings'].map((name,index)=>`<button data-tab="${name}" ${tab===name?'aria-current="page"':''}>
     <span aria-hidden="true">${['◈','✎','⚙'][index]}</span> ${label(name)}</button>`).join('')
   $('#connection').textContent=t(language(),!data?'loading':data.connected?'connected':'disconnected')

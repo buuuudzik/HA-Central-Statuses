@@ -1,6 +1,6 @@
 name: Central Statuses
 url: https://github.com/buuuudzik/HA-Central-Statuses
-version: "0.1.0"
+version: "0.1.1"
 slug: central_statuses
 description: Calculate virtual statuses from Home Assistant entities and synchronize their values
 arch: [amd64, aarch64]
