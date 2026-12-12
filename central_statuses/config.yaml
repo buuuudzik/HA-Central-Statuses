@@ -1,0 +1,16 @@
+name: Central Statuses
+url: https://github.com/buuuudzik/HA-Central-Statuses
+version: "0.1.0"
+slug: central_statuses
+description: Calculate virtual statuses from Home Assistant entities and synchronize their values
+arch: [amd64, aarch64]
+init: false
+homeassistant_api: true
+ingress: true
+ingress_port: 8099
+panel_title: Central Statuses
+panel_icon: mdi:lan-connect
+panel_admin: true
+map:
+  - type: homeassistant_config
+    read_only: false

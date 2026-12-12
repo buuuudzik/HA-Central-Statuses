@@ -1,0 +1,9 @@
+{
+  "domain": "central_statuses",
+  "name": "Central Statuses dashboard",
+  "version": "0.1.0",
+  "documentation": "https://github.com/buuuudzik/HA-Central-Statuses",
+  "dependencies": ["websocket_api"],
+  "iot_class": "local_polling",
+  "codeowners": []
+}
